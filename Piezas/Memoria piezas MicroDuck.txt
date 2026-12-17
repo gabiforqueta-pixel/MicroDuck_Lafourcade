@@ -1,2 +1,5 @@
-El GitHub en el cual nos estamos inspirando, sobre todo para la sección de diseño, contiene STL de las piezas del proyecto para imprimirlas, pero como material para editar en caso de modificaciones resulta completamente inutilizable en formato STL.
-Dados los cambios de los componentes, como el cambio de Servo de Robotis Dynamixel XL330 a MG
+  17/12/26
+El GitHub en el cual nos estamos inspirando, sobre todo para la sección de diseño, contiene STL de las piezas del proyecto para imprimirlas, pero como material para editar en caso de modificaciones resulta completamente inutilizable en formato STL. Dados los cambios de los componentes, como el cambio de Servo de Robotis Dynamixel XL330 a MG-995, solo se usaron como referencia para las proporciones.
+
+    V1:
+La V1 se usó como toma de contacto con los nuevos requisitos de diseño y para probar el mecanismo con el potenciómetro aparte conectado. Dado las nuevas dimensiones del servo MG-995 de 20,0 x 43,0 x 40,3 mm (WxHxD), en comparacion con las del servo Robotis Dynamixel XL330 de 20,0 × 34,0 × 26,0 mm (WxHxD), 

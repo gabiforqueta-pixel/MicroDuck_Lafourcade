@@ -1,1 +1,1 @@
-prueba
+El proyecto original esta compuesto principalmente por componentes personalizados o restrictivamente caros. La placa original que sirve de cerebro

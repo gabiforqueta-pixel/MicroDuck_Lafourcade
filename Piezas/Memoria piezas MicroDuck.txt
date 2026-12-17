@@ -1,5 +1,8 @@
   17/12/26
 El GitHub en el cual nos estamos inspirando, sobre todo para la sección de diseño, contiene STL de las piezas del proyecto para imprimirlas, pero como material para editar en caso de modificaciones resulta completamente inutilizable en formato STL. Dados los cambios de los componentes, como el cambio de Servo de Robotis Dynamixel XL330 a MG-995, solo se usaron como referencia para las proporciones.
 
-    V1:
-La V1 se usó como toma de contacto con los nuevos requisitos de diseño y para probar el mecanismo con el potenciómetro aparte conectado. Dado las nuevas dimensiones del servo MG-995 de 20,0 x 43,0 x 40,3 mm (WxHxD), en comparacion con las del servo Robotis Dynamixel XL330 de 20,0 × 34,0 × 26,0 mm (WxHxD), 
+    V1:  AÑADIR INFORMACIÓN
+La V1 se usó como toma de contacto con los nuevos requisitos de diseño y para probar el mecanismo con el potenciómetro aparte conectado. Dadas las nuevas dimensiones del servo MG-995 de 20,0 x 43,0 x 40,3 mm (WxHxD), en comparacion con las del servo Robotis Dynamixel XL330 de 20,0 × 34,0 × 26,0 mm (WxHxD), 
+hubo que cambiar la escala del proyecto, redondeándola a 1,5x el tamaño del modelo de Pollen Robotics.
+Dado que solo se pretende usar 90º de giro de los servos, en la V1 se integraron los potenciómetros en el diseño reductoras de velocidad x0,5 para medir con mayor precisión el cambio de giro.
+Los agarres de los potenciómetros resultaban complicados de diseñar para ser insertados con facilidad, evitar el giro, y dar estructura para que no salten dientes en el giro, por lo que se diseñó un 

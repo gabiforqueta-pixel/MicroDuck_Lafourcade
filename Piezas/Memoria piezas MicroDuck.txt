@@ -1,1 +1,2 @@
-Hubo muchos cambios necesarios en el diseño de nsq estoy probando que las cosas se guarden en su sitio si las altero
+El GitHub en el cual nos estamos inspirando, sobre todo para la sección de diseño, contiene STL de las piezas del proyecto para imprimirlas, pero como material para editar en caso de modificaciones resulta completamente inutilizable en formato STL.
+Dados los cambios de los componentes, como el cambio de Servo de Robotis Dynamixel XL330 a MG

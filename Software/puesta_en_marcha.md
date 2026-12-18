@@ -9,7 +9,7 @@ Desde mi parte comencé dándole un enfoque jerárquico:
 1. **Pruebas iniciales (MG995S de 360° + Arduino UNO):** los primeros servos con los que trabajamos eran de rotación continua y funcionaban con microsegundos. Aunque no eran los definitivos, sirvieron para validar la conectividad por capas entre el Arduino UNO, el motor y el ordenador enviando órdenes sencillas desde el monitor serie del Arduino IDE.
 2. **Cambio a servos definitivos y Arduino Nano (MG995S de 180°):** el siguiente paso lógico era probar con los motores elegidos para el proyecto, los mismos MG995S pero de **180°** (controlados por grados), trabajando ya con los **Arduino Nano** finales.
 
-![Banco de pruebas con Arduino Nano y servos MG995S de 180°](../Multimedia/move_leg.gif)
+![Banco de pruebas con Arduino Nano y servos MG995S de 180°](../Multimedia/leg_move.gif)
 
 ### Base de mantenimiento con Raspberry Pi 3B+
 

@@ -21,6 +21,8 @@ La **V1** sirvió como primera toma de contacto con los nuevos requisitos de dis
 
 #### V2 — Simplificación con potenciómetro interno *(AÑADIR INFORMACIÓN)*
 
+![Ensamblaje piernas pato](../Multimedia/Legs.jpeg)
+
 La **V2** parte de la decisión de utilizar el potenciómetro interno del propio servo para el retorno de posición (*feedback*).
 
 * Al eliminar los soportes y reductoras de los potenciómetros externos, el diseño se simplifica en todos los aspectos.

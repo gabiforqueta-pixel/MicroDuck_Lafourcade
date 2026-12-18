@@ -9,13 +9,13 @@ Desde mi parte comencé dándole un enfoque jerárquico:
 1. **Pruebas iniciales (MG995S de 360° + Arduino UNO):** los primeros servos con los que trabajamos eran de rotación continua y funcionaban con microsegundos. Aunque no eran los definitivos, sirvieron para validar la conectividad por capas entre el Arduino UNO, el motor y el ordenador enviando órdenes sencillas desde el monitor serie del Arduino IDE.
 2. **Cambio a servos definitivos y Arduino Nano (MG995S de 180°):** el siguiente paso lógico era probar con los motores elegidos para el proyecto, los mismos MG995S pero de **180°** (controlados por grados), trabajando ya con los **Arduino Nano** finales.
 
-> *![Banco de pruebas con Arduino Nano y servos MG995S de 180°](../Multimedia/move_leg.gif)*
+![Banco de pruebas con Arduino Nano y servos MG995S de 180°](../Multimedia/move_leg.gif)
 
 ### Base de mantenimiento con Raspberry Pi 3B+
 
 Tras incorporar la **Raspberry Pi 3B+** como cerebro del robot por sus características y versatilidad, instalé y configuré **Raspberry Pi OS Lite con SSH** desde el primer momento para dejar una base sólida de mantenimiento. Así, en futuras actualizaciones no hace falta depender de conexiones físicas sujetas a desgaste o mala conectividad: mientras ambos equipos estén en la misma LAN, accedo a la Pi con credenciales.
 
-> *![Prueba en la PI] (../Multimedia/sketch.jpeg)`*
+![Prueba en la PI](../Multimedia/sketch.jpeg)
 
 ### Lectura de sensores, separación de responsabilidades y actuación
 

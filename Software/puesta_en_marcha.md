@@ -26,3 +26,15 @@ Con todo en marcha, solo restaba afinar el script final y grabar el sketch:
 * **Detección de fallos y aviso visual:** si algún pin no devuelve datos (por estar desconectado o fallar), el Nano informa del problema y, como aviso visual, deja de parpadear su LED integrado.
 
 Este sketch sirve para ambas patas cambiando los IDs, será actualizado cuando se incorporen los motores de cuello y cabeza.
+
+### Comprobacion inicial de camara
+
+Utilizando la interfaz propia de la PI, decidimos emplear un módulo de cámara de vision nocturna, su conexion física es bastante sencilla, mediante un flex al **CSI (Camera Serial Interface)**, y comprobar que la PI la reconoce.
+
+![Prueba de la cam](../Multimedia/cam_connection.jpeg)
+
+Despues basta con un par de comandos para hacer una captura rápida y pasarla por scp al anfitrion.
+
+![Captura con la cam](../Multimedia/cam_capture.png)
+
+![Pasar al anfitrion para visualizar](../Multimedia/prueba.jpg)
